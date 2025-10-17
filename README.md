@@ -1,16 +1,34 @@
-# navigation_demo
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
 
-A new Flutter project.
+<h1 align="center">🌟 Navify — Flutter Navigation Demo</h1>
 
-## Getting Started
+<p align="center">
+A modern and colorful Flutter app demonstrating navigation between multiple screens (Home, About, Contact) using named routes — with smooth UI design and theme customization.
+</p>
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🚀 **Named Route Navigation** — Smooth navigation between screens  
+- 🎨 **Custom Theme** — Bright colors and rounded buttons  
+- 🧩 **Modular Codebase** — Organized screen structure  
+- 📱 **Responsive Design** — Works on multiple screen sizes  
+- 🔙 **Back Navigation Support**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 App Screenshots
+
+| Home Screen | About Screen | Contact Screen |
+|--------------|---------------|----------------|
+| ![Home](https://github.com/user-attachments/assets/dd3a8e32-677e-4818-ad77-50968fa1e6e4) | ![About](https://github.com/user-attachments/assets/2399200f-b08f-489d-b977-bceb29a712cc) | ![Contact](https://github.com/user-attachments/assets/e22f39fa-71b0-44b0-b189-a8ac4a4edbe5) |
+
+---
+
+## 🗂️ Project Structure
+
